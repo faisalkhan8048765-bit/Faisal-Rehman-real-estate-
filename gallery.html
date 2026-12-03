@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Faisal Rehman Real Estate - D.I. Khan</title>
+  <meta name="description" content="View high-resolution photo galleries of luxury houses, architectural facades, designer interiors, and landscape gardens in D.I. Khan by Faisal Rehman Real Estate.">
+  <meta name="author" content="Faisal Rehman">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container topbar-wrapper">
+      <div class="topbar-info">
+        <span class="topbar-item">
+          <i class="fa-solid fa-location-dot"></i> Near State Life Building, D.I. Khan, Pakistan
+        </span>
+        <span class="topbar-item">
+          <i class="fa-solid fa-phone"></i> <a href="tel:+923001234567">+92 300 1234567</a>
+        </span>
+        <span class="topbar-item">
+          <i class="fa-solid fa-envelope"></i> <a href="mailto:info@faisalrehmanrealestate.pk">info@faisalrehmanrealestate.pk</a>
+        </span>
+      </div>
+      <div class="topbar-socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-crest">FR</div>
+        <div class="logo-text">
+          <span class="logo-name">Faisal Rehman</span>
+          <span class="logo-subtitle">Real Estate • D.I. Khan</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="properties.html" class="nav-link">Properties</a>
+        <a href="gallery.html" class="nav-link active">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn-gold btn-sm">Schedule a Visit</a>
+        <button class="mobile-toggle" aria-label="Open Mobile Menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav">
+    <div>
+      <div class="mobile-nav-header">
+        <div class="brand-logo">
+          <div class="logo-crest" style="width:36px; height:36px; font-size:1.2rem;">FR</div>
+          <div class="logo-text">
+            <span class="logo-name" style="font-size:1.15rem;">Faisal Rehman</span>
+            <span class="logo-subtitle">Luxury Real Estate</span>
+          </div>
+        </div>
+        <button class="mobile-nav-close" aria-label="Close Mobile Menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home <i class="fa-solid fa-angle-right"></i></a>
+        <a href="about.html" class="mobile-nav-link">About Us <i class="fa-solid fa-angle-right"></i></a>
+        <a href="properties.html" class="mobile-nav-link">Properties <i class="fa-solid fa-angle-right"></i></a>
+        <a href="gallery.html" class="mobile-nav-link active">Gallery <i class="fa-solid fa-angle-right"></i></a>
+        <a href="contact.html" class="mobile-nav-link">Contact <i class="fa-solid fa-angle-right"></i></a>
+      </div>
+    </div>
+    <div class="mobile-nav-footer">
+      <a href="contact.html" class="btn btn-gold" style="width: 100%; margin-bottom: 1rem;">Schedule a Visit</a>
+      <p style="font-size: 0.8rem; color: #8892a0; text-align: center;">Near State Life Building, D.I. Khan</p>
+    </div>
+  </aside>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-tag">High-Resolution Showcase</span>
+      <h1 class="text-white">Luxury Property Gallery</h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span style="color: #fff;">Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="section">
+    <div class="container">
+      
+      <!-- Filter Tabs -->
+      <div class="gallery-filter">
+        <button class="gallery-filter-btn active" data-gallery-filter="all">All Photography</button>
+        <button class="gallery-filter-btn" data-gallery-filter="exterior">Exterior Architecture</button>
+        <button class="gallery-filter-btn" data-gallery-filter="interior">Interior Design</button>
+        <button class="gallery-filter-btn" data-gallery-filter="living">Living Rooms</button>
+        <button class="gallery-filter-btn" data-gallery-filter="bedrooms">Bedrooms</button>
+        <button class="gallery-filter-btn" data-gallery-filter="kitchens">Kitchen & Dining</button>
+        <button class="gallery-filter-btn" data-gallery-filter="gardens">Gardens & Pools</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid">
+        
+        <!-- 1 -->
+        <div class="gallery-item" data-cat="exterior">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80" alt="Twilight Villa Facade" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Twilight Architectural Facade</h4>
+            <span class="gallery-cat">Exterior Architecture</span>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="gallery-item" data-cat="interior">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80" alt="Double Height Grand Foyer" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Double Height Grand Entrance Foyer</h4>
+            <span class="gallery-cat">Interior Design</span>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="gallery-item" data-cat="living">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80" alt="Bespoke Formal Lounge" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Bespoke Formal Family Lounge</h4>
+            <span class="gallery-cat">Living Rooms</span>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="gallery-item" data-cat="bedrooms">
+          <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=80" alt="Presidential Master Bedroom" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Presidential Master Bedroom Suite</h4>
+            <span class="gallery-cat">Bedrooms</span>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="gallery-item" data-cat="kitchens">
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=80" alt="Italian Island Kitchen" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Italian Quartz Island Kitchen</h4>
+            <span class="gallery-cat">Kitchen & Dining</span>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="gallery-item" data-cat="gardens">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80" alt="Manicured Palms and Courtyard" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Manicured Palms & Courtyard</h4>
+            <span class="gallery-cat">Gardens & Pools</span>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="gallery-item" data-cat="gardens">
+          <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1000&q=80" alt="Private Plunge Pool" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Private Heated Plunge Pool</h4>
+            <span class="gallery-cat">Gardens & Pools</span>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="gallery-item" data-cat="kitchens">
+          <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1000&q=80" alt="Contemporary Dining Room" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Contemporary 10-Seater Dining Hall</h4>
+            <span class="gallery-cat">Kitchen & Dining</span>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="gallery-item" data-cat="exterior">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Modern Minimalist Frontage" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Modern Minimalist Frontage</h4>
+            <span class="gallery-cat">Exterior Architecture</span>
+          </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="gallery-item" data-cat="interior">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" alt="Designer Staircase & Marble" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Curved Marble Floating Staircase</h4>
+            <span class="gallery-cat">Interior Design</span>
+          </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="gallery-item" data-cat="bedrooms">
+          <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1000&q=80" alt="Executive Guest Suite" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Executive Guest Bedroom</h4>
+            <span class="gallery-cat">Bedrooms</span>
+          </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="gallery-item" data-cat="living">
+          <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1000&q=80" alt="Sunlit Private Terrace Lounge" class="gallery-item-img">
+          <div class="gallery-overlay">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4 class="gallery-title">Sunlit Private Terrace Lounge</h4>
+            <span class="gallery-cat">Living Rooms</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tour Booking Strip -->
+      <div style="margin-top: 4.5rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 2.5rem; text-align: center; box-shadow: var(--shadow-sm);">
+        <h3 style="margin-bottom: 0.5rem; font-size: 1.6rem;">Experience These Architectural Spaces In Person</h3>
+        <p style="color: #64748b; max-width: 600px; margin: 0 auto 1.5rem auto;">
+          Photos only tell part of the story. Schedule a private guided walk-through with Faisal Rehman to experience the finishes, lighting, and scale firsthand.
+        </p>
+        <a href="contact.html" class="btn btn-gold">
+          <i class="fa-regular fa-calendar-check"></i> Book An In-Person Walkthrough
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="logo-crest">FR</div>
+            <div class="logo-text">
+              <span class="logo-name">Faisal Rehman</span>
+              <span class="logo-subtitle">Real Estate • D.I. Khan</span>
+            </div>
+          </div>
+          <p>
+            D.I. Khan's premier real estate consultancy, specializing in the marketing, sales, and verified acquisition of high-end luxury houses, custom villas, and prime residential developments.
+          </p>
+          <div style="margin-top: 1rem; color: #dfc7a4; font-size: 0.85rem; font-weight: 500;">
+            Founder & CEO: Faisal Rehman
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a>
+            <a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a>
+            <a href="properties.html"><i class="fa-solid fa-angle-right"></i> Featured Properties</a>
+            <a href="gallery.html"><i class="fa-solid fa-angle-right"></i> Photo Gallery</a>
+            <a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Property Types</h4>
+          <div class="footer-links">
+            <a href="properties.html"><i class="fa-solid fa-angle-right"></i> 1 Kanal Luxury Villas</a>
+            <a href="properties.html"><i class="fa-solid fa-angle-right"></i> 10–12 Marla Bungalows</a>
+            <a href="properties.html"><i class="fa-solid fa-angle-right"></i> Skyline Penthouses</a>
+            <a href="properties.html"><i class="fa-solid fa-angle-right"></i> Solar-Powered Homes</a>
+            <a href="properties.html"><i class="fa-solid fa-angle-right"></i> Gated Community Estates</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Office Information</h4>
+          <div class="footer-contact-items">
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Near State Life Building, Main Circular Road, Dera Ismail Khan, KP, Pakistan</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+923001234567">+92 300 1234567</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:info@faisalrehmanrealestate.pk">info@faisalrehmanrealestate.pk</a>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-clock"></i>
+              <span>Mon – Sat: 9:00 AM – 7:30 PM (Sun by Appointment)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Faisal Rehman Real Estate. All rights reserved. Designed for elite real estate in D.I. Khan, Pakistan.
+        </div>
+        <div class="footer-social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="gallery-lightbox">
+    <button class="lightbox-close" aria-label="Close Lightbox"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous Photo"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="lightbox-nav lightbox-next" aria-label="Next Photo"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Gallery Preview" class="lightbox-img">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to Top"><i class="fa-solid fa-chevron-up"></i></button>
+  <script src="js/script.js"></script>
+</body>
+</html>
